@@ -1,3 +1,5 @@
+## 20261202 | [Home of the emperors](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+![](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261130 | [Skimming the sea](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ![](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261129 | [Bridges through time](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
