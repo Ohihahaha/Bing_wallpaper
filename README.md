@@ -1,3 +1,5 @@
+## 20261221 | [Warming up the polar night](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+![](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261220 | [A black and white winter](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ![](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261219 | [The glow of inspiration](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
