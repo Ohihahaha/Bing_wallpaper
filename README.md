@@ -1,3 +1,5 @@
+## 20261225 | ['Twas the night before Christmas](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+![](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261224 | [Wrapped in lights](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ![](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261223 | [A nub of holiday magic](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
