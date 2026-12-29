@@ -1,3 +1,5 @@
+## 20261229 | [Carved in sandstone](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+![](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261228 | [Where icebergs are born](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ![](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261227 | [A breath of fresh air](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
