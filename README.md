@@ -1,3 +1,5 @@
+## 20270102 | [New Year naps](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+![](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20270101 | [Goodbye 2026!](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ![](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 ## 20261231 | [A fortress in the sky](https://cn.bing.com/th?id=OHR.CastleCalascio_EN-US8069987053_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
